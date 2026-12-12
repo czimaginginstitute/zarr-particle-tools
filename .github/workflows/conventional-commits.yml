@@ -19,4 +19,4 @@ jobs:
   conventional_commit_title:
     runs-on: ubuntu-latest
     steps:
-      - uses: chanzuckerberg/github-actions/.github/actions/conventional-commits@8c62838f47f7bc5719004fa95525cfefdcbdb327
+      - uses: chanzuckerberg/github-actions/.github/actions/conventional-commits@3e08ece705d0aa2257938dcd057922c25d198134
